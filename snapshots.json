@@ -816719,9 +816719,214 @@
           "restricted": false
         }
       ]
+    },
+    {
+      "ts": "2027-01-01T00:55:42.643Z",
+      "players": [
+        {
+          "rank": 1,
+          "name": "Pearlicles",
+          "uuid": "eff781ad-bfaf-4998-afaf-758cbb78246b",
+          "sr": 1874020,
+          "completions": 7226,
+          "gambits": 21496,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 2,
+          "name": "Kolo5n",
+          "uuid": "f834c92a-84e0-42b3-a9bb-c8b4d6e74928",
+          "sr": 1650310,
+          "completions": 6438,
+          "gambits": 18512,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 3,
+          "name": "Z77S",
+          "uuid": "6b5d3e61-ca0e-43db-b939-7198829087a6",
+          "sr": 1586720,
+          "completions": 6385,
+          "gambits": 16698,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 4,
+          "name": "Budiono",
+          "uuid": "02115748-53c2-4a43-afd7-5412d8e01f8a",
+          "sr": 1568840,
+          "completions": 6335,
+          "gambits": 16253,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 5,
+          "name": "15h",
+          "uuid": "5e22209b-e586-4a08-8761-aa6bde56a090",
+          "sr": 1281000,
+          "completions": 4997,
+          "gambits": 14380,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 6,
+          "name": null,
+          "uuid": "redacted",
+          "sr": 1205760,
+          "completions": 5087,
+          "gambits": 10648,
+          "supportRank": null,
+          "restricted": true
+        },
+        {
+          "rank": 7,
+          "name": "Nergi",
+          "uuid": "024313b5-5f32-400e-8a0e-ac563677d808",
+          "sr": 1201250,
+          "completions": 4768,
+          "gambits": 12957,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 8,
+          "name": "Bait",
+          "uuid": "b80f111c-3e5a-4976-9ebb-03e33c9f7af5",
+          "sr": 1152130,
+          "completions": 4539,
+          "gambits": 12671,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 9,
+          "name": "suraimu1233301",
+          "uuid": "134caf3a-5fed-4bd9-958e-8806b47b1291",
+          "sr": 1134700,
+          "completions": 4639,
+          "gambits": 11087,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 10,
+          "name": "otsukaree",
+          "uuid": "48c3e097-dc62-4bea-974a-7ab4284459a7",
+          "sr": 1103610,
+          "completions": 4272,
+          "gambits": 12545,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 11,
+          "name": "Teslanator",
+          "uuid": "960e75cc-0f5d-4677-a6d3-f008ceda9f4c",
+          "sr": 1080890,
+          "completions": 4198,
+          "gambits": 12237,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 12,
+          "name": "MrHmar",
+          "uuid": "35f63806-4f34-4abb-99aa-ca54a5328696",
+          "sr": 1079960,
+          "completions": 4208,
+          "gambits": 12151,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 13,
+          "name": "ArcuCresyn",
+          "uuid": "9465a632-040b-479e-8458-e21191ed3fcc",
+          "sr": 1022140,
+          "completions": 4183,
+          "gambits": 10186,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 14,
+          "name": "muffinsko",
+          "uuid": "24369ee1-3d07-43cc-a660-a6c34218cbc9",
+          "sr": 960890,
+          "completions": 3771,
+          "gambits": 10646,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 15,
+          "name": "Polar87",
+          "uuid": "ad3ad00c-cdc9-4c49-bd21-fc83870fae8c",
+          "sr": 957190,
+          "completions": 3683,
+          "gambits": 11035,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 16,
+          "name": "ELK0NG",
+          "uuid": "7fbf40dc-5977-4b9e-b7fd-61f5fff24654",
+          "sr": 837740,
+          "completions": 3299,
+          "gambits": 9212,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 17,
+          "name": "Umidayoo",
+          "uuid": "da5fc710-a826-4598-99cb-293df9fff8bc",
+          "sr": 819450,
+          "completions": 3223,
+          "gambits": 9006,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 18,
+          "name": null,
+          "uuid": "redacted",
+          "sr": 814810,
+          "completions": 3137,
+          "gambits": 9379,
+          "supportRank": null,
+          "restricted": true
+        },
+        {
+          "rank": 19,
+          "name": "AllIWantForXmas",
+          "uuid": "69a7a6f2-e3a1-4226-8bad-4d51e14659d8",
+          "sr": 777960,
+          "completions": 3003,
+          "gambits": 8913,
+          "supportRank": "champion",
+          "restricted": false
+        },
+        {
+          "rank": 20,
+          "name": "Timotha",
+          "uuid": "950b7f8c-e253-40e8-a41e-f1b213b7b9b4",
+          "sr": 707990,
+          "completions": 3000,
+          "gambits": 6230,
+          "supportRank": "champion",
+          "restricted": false
+        }
+      ]
     }
   ],
-  "updated": "2027-01-01T00:53:45.816Z",
+  "updated": "2027-01-01T00:55:42.643Z",
   "config": {
     "leaderboard": "frumaSrPlayers",
     "raidName": "Fruma",
